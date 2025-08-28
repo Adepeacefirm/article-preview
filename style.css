@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ECF2F8;
+}
+
+main {
+    width: 80%;
+    margin-inline: auto;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    margin-top: 3rem;
+    color: #48556A;
+    border-radius: 10px;
+}
+
+.drawers-img {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.drawers-content {
+    padding: 1rem 2rem;
+}
+
+.drawers-content h2 {
+    font-size: 1.2rem;
+    padding-bottom: 1rem;
+}
+
+#ever {
+    font-size: 0.75rem;
+    padding-bottom: 2rem;
+}
+
+.profile {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 1rem;
+}
+
+.michelle-img {
+    width: 15%;
+    border-radius: 50%;
+}
+
+.profile-michelle {
+    font-size: 0.7rem;
+    position: relative;
+    z-index: 1;
+}
+
+.share-img {
+    width: 6%;
+    background-color: #ECF2F8;
+    margin-left: 3.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.share-img:hover, .share-click img:hover {
+    cursor: pointer;
+}
+
+.share-click {
+    background-color: #48556A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: -4rem;
+    position: absolute;
+    z-index: 9999;
+    width: 80%;
+}
+
+.share-click p {
+    color: white;
+    text-align: center;
+    font-size: 0.7rem;
+
+}
+
+.share-click img {
+    width: 6%;
+    padding-block: 1rem;
+}
+
+.share-two{
+    background-color: white;
+    border-radius: 50%;
+    width: 5%;
+    height: 25px;
+    margin-block: 1.3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 3rem;
+}
+
+.share-two img {
+    border-radius: 50%;
+    width: 100%;
+}
+
+.no-display {
+    display: none;
+}
